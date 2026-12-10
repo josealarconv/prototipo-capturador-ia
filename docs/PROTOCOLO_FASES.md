@@ -1,3 +1,5 @@
+<!-- v1.0 — 2026-08-17 -->
+
 # Protocolo de Fases y Traspaso de Contexto
 
 Este documento define cómo se cierra una fase y cómo se abre un chat nuevo sin perder contexto.

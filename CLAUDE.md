@@ -1,3 +1,5 @@
+<!-- v1.0 — 2026-08-17 -->
+
 # CLAUDE.md — Prototipo Capturador IA
 
 ## Qué es este repositorio

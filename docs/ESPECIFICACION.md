@@ -1,3 +1,5 @@
+<!-- v1.0 — 2026-08-17 -->
+
 # PROTOTIPO — Capturador IA Universal
 
 > **Naturaleza de este proyecto**
